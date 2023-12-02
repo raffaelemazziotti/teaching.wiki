@@ -1,3 +1,5 @@
+[<img src="https://cdn-icons-png.flaticon.com/512/4403/4403555.png" width="100"/>](https://cdn-icons-png.flaticon.com/512/4403/4403555.png)
+
 
 # ESAMI
 ## Durante l'esame scritto, posso sostenere solo un modulo?
