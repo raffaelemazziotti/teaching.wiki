@@ -11,6 +11,12 @@ No.
 ## Quando devo per forza sostenere l'esame orale?
 Se ha preso un voto minore di 21
 
+## Posso anticipare la data della prova orale?
+no, a meno che non ci siano esigenze particolari di salute o calamità naturali
+
+## Posso sostenere l'orale su un solo modulo?
+no
+
 # Tesi
 
 ## Vorrei fare la tesi con lei, cosa devo fare?
