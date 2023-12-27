@@ -2,20 +2,29 @@
 
 
 # ESAMI
-## Durante l'esame scritto, posso sostenere solo un modulo?
+
+## Procedure
+
+### Durante l'esame scritto, posso sostenere solo un modulo?
 Si, se lo ha gia sostenuto in precedenza il voto si sovrascrive.
 
-## La seconda volta che ho fatto il compito ho ricevuto un voto più basso, posso tornare indietro?
+### La seconda volta che ho fatto il compito ho ricevuto un voto più basso, posso tornare indietro?
 No.
 
-## Quando devo per forza sostenere l'esame orale?
+### Quando devo per forza sostenere l'esame orale?
 Se ha preso un voto minore di 21
 
-## Posso anticipare la data della prova orale?
-no, a meno che non ci siano esigenze particolari di salute o calamità naturali
+### Posso anticipare la data della prova orale?
+no, a meno che non ci siano esigenze particolari di salute (debitamente certificata) o calamità naturali
 
-## Posso sostenere l'orale su un solo modulo?
+### Posso sostenere l'orale su un solo modulo?
 no
+
+## Verbalizzazione
+
+## Ho sostenuto entrambi i parziali e ho raggiunto un voto maggiore di 21, cosa devo fare per verbalizzare?
+Se ha conseguito anche l'esame di psicologia fisiologica allora può iscriversi all'esame integrato, indicando nelle note il voto conseguito ad entrambi gli esami nella formula: MAZZIOTTI ##/##/##: ** DELVIVA ##/##/##: ** (dove ##/##/## è il giorno mese e anno di conseguimento e ** è il voto) 
+
 
 # Tesi
 
